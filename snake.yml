@@ -1,26 +1,100 @@
+ <div align="center">
 
-name: Generate Contribution Snake
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:00C9A7,100:0077B6&height=200&section=header&text=SUGANTH%20G&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2000&pause=700&color=00F5D4&center=true&vCenter=true&width=750&lines=Hey+There!+I'm+SUGANTH+G;Java+Developer+%E2%98%95;Aspiring+Software+Engineer;Full+Stack+Developer;Problem+Solver+%F0%9F%A7%A0;Welcome+to+my+GitHub+Profile!" />
 
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: suganth-g
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+<br/>
 
-      - name: Deploy Snake
-        uses: peaceiris/actions-gh-pages@v3
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: dist
-          publish_branch: output
+<img src="https://komarev.com/ghpvc/?username=suganth-g&label=PROFILE+VIEWS&color=00C9A7&style=for-the-badge"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## ⚡ DEVELOPER MODE ACTIVATED
+
+<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="350"/>
+
+### Building • Learning • Solving Problems
+
+</div>
+
+## 👨‍💻 ABOUT ME
+
+```java
+public class Suganth {
+    String name = "Suganth G";
+    String role = "Aspiring Software Engineer";
+    String language = "Java";
+    String frontend = "React.js";
+    String backend = "Node.js";
+    String database = "MongoDB";
+
+    void goal() {
+        System.out.println("Building something awesome!");
+    }
+}
+```
+
+## 🛠️ TECH STACK
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,js,ts,react,nodejs,mongodb,html,css,git,github,vscode&theme=dark" />
+
+</div>
+
+## 💻 CODING TERMINAL
+
+```bash
+> initializing developer profile...
+> loading Java skills...
+> loading problem-solving mode...
+> connecting to GitHub...
+> status: BUILDING SOMETHING GREAT 🚀
+```
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=suganth-g&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=suganth-g&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suganth-g&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+## 🐍 CONTRIBUTION ANIMATION
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/suganth-g/suganth-g/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+</div>
+
+## 🌐 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/suganth--g/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/></a>
+
+<a href="https://github.com/suganth-g"><img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/></a>
+
+<a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge&logo=leetcode"/></a>
+
+</div>
+
+<div align="center">
+
+### ✨ KEEP BUILDING. KEEP LEARNING.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,50:00C9A7,100:020024&height=120&section=footer"/>
+
+</div>
