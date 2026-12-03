@@ -13,17 +13,14 @@ Building • Learning • Solving Problems
 <tr>
 <td width="50%" align="center">
 
+</td>
+<td width="50%">
+
 ```text
        /\_/\
       ( o.o )
        > ^ <
    DEVELOPER
-```
-
-</td>
-<td width="50%">
-
-```text
 ┌──────── TECH STACK ────────┐
 │ Languages: Java, JS, TS    │
 │ Frontend:  React.js        │
