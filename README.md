@@ -62,42 +62,6 @@ public class Suganth {
 
 </div>
 
----
-
-## 📊 GITHUB COMMAND CENTER
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=suganth-g&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=suganth-g&theme=tokyonight&hide_border=true"/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suganth-g&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## 🐍 CONTRIBUTION SNAKE ANIMATION
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/suganth-g/suganth-g/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
-
----
-
-## 🌌 MY CODING ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=suganth-g&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
-
----
-
 ## 🌐 CONNECT WITH ME
 
 <div align="center">
