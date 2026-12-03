@@ -12,7 +12,7 @@ Building • Learning • Solving Problems
 <table>
 <tr>
 
-<td width="90%">
+<td width="90%" align="center">
 
 ```text
        /\_/\
