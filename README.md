@@ -1,8 +1,8 @@
-<!--I AM SUGANTH G | GitHub Profile README -->
+<!-- SUGANTH G | GitHub Profile README -->
 
 <div align="center">
 
-# SUGANTH G
+# I AM SUGANTH G
 ### Aspiring Software Engineer | Java Developer | Problem Solver
 
 Building • Learning • Solving Problems
