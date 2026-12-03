@@ -11,10 +11,8 @@ Building • Learning • Solving Problems
 
 <table>
 <tr>
-<td width="50%" align="center">
 
-</td>
-<td width="50%">
+<td width="90%">
 
 ```text
        /\_/\
