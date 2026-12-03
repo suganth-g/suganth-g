@@ -1,4 +1,4 @@
-<!-- SUGANTH G | GitHub Profile README -->
+<!--I AM SUGANTH G | GitHub Profile README -->
 
 <div align="center">
 
@@ -27,8 +27,7 @@ Building • Learning • Solving Problems
 ┌──────── TECH STACK ────────┐
 │ Languages: Java, JS, TS    │
 │ Frontend:  React.js        │
-│ Backend:   Node.js         │
-│ Realtime:  Socket.IO       │
+│ Backend:   Node.js         │       │
 │ Database:  MongoDB         │
 │ Tools:     Git, GitHub     │
 └────────────────────────────┘
@@ -40,5 +39,5 @@ Building • Learning • Solving Problems
 
 - 💼 LinkedIn: [SUGANTH G](https://www.linkedin.com/in/suganth--g/)
 - 💻 GitHub: [suganth-g](https://github.com/suganth-g)
-- 🎓 B.Tech AI & ML | Bannari Amman Institute of Technology
+-    Leet code:
 
