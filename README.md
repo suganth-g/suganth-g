@@ -4,8 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=1500&pause=500&color=00F5D4&center=true&vCenter=true&width=850&height=100&lines=HELLO+WORLD!+%F0%9F%91%8B;I+AM+SUGANTH+G;JAVA+DEVELOPER+%E2%98%95;FULL+STACK+DEVELOPER+%F0%9F%9A%80;PROBLEM+SOLVER+%F0%9F%A7%A0;CODE.+CREATE.+INNOVATE."/>
 
-<img src="https://komarev.com/ghpvc/?username=suganth-g&style=for-the-badge&color=00F5D4&label=PROFILE+VISITORS"/>
-
 </div>
 
 
