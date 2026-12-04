@@ -8,17 +8,6 @@
 
 </div>
 
----
-
-<div align="center">
-
-## ⚡ THE DEVELOPER UNIVERSE
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="75%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=1800&pause=500&color=00F5D4&center=true&vCenter=true&width=600&lines=Turning+ideas+into+reality...;Debugging+is+part+of+the+journey...;Learning+something+new+every+day..."/>
-
-</div>
 
 ## 🧑‍💻 ABOUT ME
 
@@ -42,25 +31,9 @@ public class Suganth {
 }
 ```
 
----
 
-## ⚙️ MY TECH ARSENAL
 
-<div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,react,nodejs,mongodb,html,css,git,github,vscode&theme=dark&perline=6"/>
-
-</div>
-
----
-
-## 🖥️ LIVE CODING TERMINAL
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1000&pause=500&color=00FF41&background=00000000&center=true&vCenter=true&width=700&height=160&lines=%24+whoami;Suganth+G+%7C+Developer;%24+java+--version;Java+Developer+Mode+Activated;%24+git+status;Everything+is+ready+to+build;%24+echo+%22Keep+Learning%22;Keep+Learning+%F0%9F%9A%80"/>
-
-</div>
 
 ## 🌐 CONNECT WITH ME
 
@@ -80,12 +53,4 @@ public class Suganth {
 
 </div>
 
----
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2000&pause=800&color=00F5D4&center=true&vCenter=true&width=700&lines=THANKS+FOR+VISITING!;SEE+YOU+IN+THE+NEXT+COMMIT!;HAPPY+CODING!+%F0%9F%9A%80"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:001F3F,100:000000&height=150&section=footer&animation=fadeIn"/>
-
-</div>
