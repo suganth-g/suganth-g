@@ -39,10 +39,10 @@ public class Suganth {
 <i<a href="https://github.com/YOUR_USERNAME" target="_blank">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
-
+<br><br>
 <a href="https://suganthg.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-007ACC?style=for-the-badge&logo=vercel&logoColor=white">
-</a>mg src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
 </a>
 
 </div>
