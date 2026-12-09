@@ -26,25 +26,26 @@ public class Suganth {
 
 
 ## 🌐 CONNECT WITH ME
-
 <div align="center">
 
 <a href="https://www.linkedin.com/in/suganth--g/">
-<img src="https://img.shields.io/badge/LINKEDIN-00A0DC?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
+
 <a href="https://github.com/suganth-g">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
+
 <a href="https://leetcode.com/">
 <i<a href="https://github.com/YOUR_USERNAME" target="_blank">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
-<br><br>
-<a href="https://suganthg.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/PORTFOLIO-007ACC?style=for-the-badge&logo=vercel&logoColor=white">
-</a>
+    
+<a href="https://suganthg.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-6C63FF?style=for-the-badge&logo=vercel&logoColor=white">
 </a>
 
+</div>
 </div>
 
 
