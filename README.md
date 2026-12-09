@@ -37,12 +37,11 @@ public class Suganth {
 </a>
 
 <a href="https://leetcode.com/">
-<i<a href="https://github.com/YOUR_USERNAME" target="_blank">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
     
 <a href="https://suganthg.vercel.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-6C63FF?style=for-the-badge&logo=vercel&logoColor=white">
+  <img src="https://img.shields.io/badge/PORTFOLIO-6C63FF?style=for-the-badge&logo=vercel&logoColor=white">
 </a>
 
 </div>
