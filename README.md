@@ -41,7 +41,7 @@ public class Suganth {
 </a>
 <br><br>
 <a href="https://suganthg.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-007ACC?style=for-the-badge&logo=vercel&logoColor=white">
+  <img src="https://img.shields.io/badge/PORTFOLIO-007ACC?style=for-the-badge&logo=vercel&logoColor=white">
 </a>
 </a>
 
