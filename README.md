@@ -40,7 +40,9 @@ public class Suganth {
 <a href="https://leetcode.com/">
 <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
-
+<a href="https://suganthg.vercel.app/">
+<img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
 </div>
 
 
