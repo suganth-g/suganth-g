@@ -28,22 +28,20 @@ public class Suganth {
 ## 🌐 CONNECT WITH ME
 <div align="center">
 
-<a href="https://www.linkedin.com/in/suganth--g/">
+<a href="YOUR_LINKEDIN_URL">
   <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
-
-<a href="https://github.com/suganth-g">
+<a href="YOUR_GITHUB_URL">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
-
-<a href="https://leetcode.com/">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
-    
 <a href="https://suganthg.vercel.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-6C63FF?style=for-the-badge&logo=vercel&logoColor=white">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-6C63FF?style=for-the-badge&logo=vercel&logoColor=white">
+</a>
+<a href="https://leetcode.com/u/YOUR_USERNAME/">
+  <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
 </a>
 
+</div>
 </div>
 </div>
 
