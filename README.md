@@ -32,14 +32,15 @@ public class Suganth {
 <a href="https://www.linkedin.com/in/suganth--g/">
 <img src="https://img.shields.io/badge/LINKEDIN-00A0DC?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
+<br>
 <a href="https://github.com/suganth-g">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
+<br>
 <a href="https://leetcode.com/">
 <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
+<br>
 <a href="https://suganthg.vercel.app/">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=Portfilo&logoColor=white">
 </a>
