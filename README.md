@@ -1,6 +1,6 @@
 ## 👨‍💻 About Me
 
-Hi, I'm **Suganth G**, an aspiring Software Engineer passionate about building scalable applications, solving complex problems, and exploring software architecture.
+An aspiring Software Engineer passionate about building scalable applications, solving complex problems, and exploring software architecture.
 
 - 🎯 Focused on **Java, Data Structures & Algorithms**
 - ⚙️ Interested in **Backend Development & System Design**
@@ -45,12 +45,4 @@ public class Suganth {
   <a href="https://suganthg.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-</div>
-
----
-
-<div align="center">
-
-**"Consistency transforms beginners into professionals."**
-
 </div>
