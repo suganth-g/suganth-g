@@ -42,6 +42,7 @@ public class Suganth {
   <a href="YOUR_LEETCODE_URL">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
+    <br><br>
   <a href="https://suganthg.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
